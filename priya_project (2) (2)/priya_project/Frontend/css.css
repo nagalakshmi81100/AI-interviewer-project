@@ -1,0 +1,353 @@
+/* ==========================
+   Global Styles
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0f172a;
+    color: #e5e7eb;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    min-height: 100vh;
+}
+
+/* ==========================
+   Navbar
+========================== */
+
+.navbar {
+    background: rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.brand-gradient {
+    background: linear-gradient(90deg, #22c55e, #38bdf8);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    font-weight: 700;
+}
+
+/* ==========================
+   Hero Section
+========================== */
+
+.hero {
+    padding: 4rem 0 2rem;
+}
+
+.hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.8);
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    font-size: 0.85rem;
+}
+
+.hero-title {
+    font-size: 2.4rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    color: #94a3b8;
+    max-width: 480px;
+}
+
+.pill-badge {
+    display: inline-block;
+    padding: 0.3rem 0.8rem;
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    font-size: 0.75rem;
+    color: #cbd5f5;
+    margin-right: 0.4rem;
+}
+
+/* ==========================
+   Chat Card
+========================== */
+
+.chat-card {
+    background: #020617;
+    border-radius: 1rem;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    min-height: 450px;
+}
+
+/* ==========================
+   Chat Header
+========================== */
+
+.chat-header {
+    padding: 0.8rem 1rem;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.4);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.chat-header-left {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.bot-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: radial-gradient(circle at top left, #22c55e, #0f172a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #22c55e;
+    border-radius: 50%;
+}
+
+.chat-header-status {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    font-size: 0.75rem;
+    color: #22c55e;
+}
+
+/* ==========================
+   Chat Body
+========================== */
+
+.chat-body {
+    flex: 1;
+    padding: 1rem;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+/* Scrollbar */
+
+.chat-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chat-body::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 10px;
+}
+
+.chat-body::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+/* ==========================
+   Messages
+========================== */
+
+.message-row {
+    display: flex;
+    margin-bottom: 0.4rem;
+}
+
+.message-row.bot {
+    justify-content: flex-start;
+}
+
+.message-row.user {
+    justify-content: flex-end;
+}
+
+.message-bubble {
+    max-width: 75%;
+    padding: 0.6rem 0.8rem;
+    border-radius: 0.75rem;
+    font-size: 0.9rem;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.message-bubble.bot {
+    background: #020617;
+    border: 1px solid rgba(148, 163, 184, 0.5);
+    color: #e5e7eb;
+    border-bottom-left-radius: 0.25rem;
+}
+
+.message-bubble.user {
+    background: #22c55e;
+    color: #022c22;
+    border-bottom-right-radius: 0.25rem;
+}
+
+.message-meta {
+    margin-top: 0.2rem;
+    font-size: 0.7rem;
+    color: #64748b;
+}
+
+/* ==========================
+   Chat Footer
+========================== */
+
+.chat-footer {
+    padding: 0.8rem 1rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.4);
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* ==========================
+   Input
+========================== */
+
+.form-control-dark {
+    background: #020617;
+    color: #e5e7eb;
+    border: 1px solid rgba(148, 163, 184, 0.6);
+    font-size: 0.9rem;
+}
+
+.form-control-dark::placeholder {
+    color: #64748b;
+}
+
+.form-control-dark:focus {
+    background: #020617;
+    color: #e5e7eb;
+    border-color: #22c55e;
+    box-shadow: 0 0 0 0.1rem rgba(34, 197, 94, 0.4);
+    outline: none;
+}
+
+/* ==========================
+   Buttons
+========================== */
+
+.btn-send {
+    background: linear-gradient(90deg, #22c55e, #38bdf8);
+    color: #020617;
+    border: none;
+    border-radius: 999px;
+    padding: 0.45rem 1.1rem;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn-send:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+.btn-outline-light {
+    border-radius: 999px;
+    border: 1px solid rgba(148, 163, 184, 0.6);
+    color: #e5e7eb;
+    background: transparent;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-light:hover {
+    background: rgba(148, 163, 184, 0.2);
+    color: #ffffff;
+}
+
+/* ==========================
+   Labels & Chips
+========================== */
+
+.section-label {
+    margin-bottom: 0.4rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+}
+
+.feature-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.8rem;
+}
+
+.feature-chip {
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    background: rgba(15, 23, 42, 0.9);
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    color: #cbd5f5;
+    transition: all 0.3s ease;
+}
+
+.feature-chip:hover {
+    background: rgba(34, 197, 94, 0.2);
+    border-color: #22c55e;
+}
+
+/* ==========================
+   Responsive
+========================== */
+
+@media (max-width: 768px) {
+
+    .hero {
+        padding-top: 3rem;
+    }
+
+    .hero-title {
+        font-size: 1.9rem;
+    }
+
+    .chat-card {
+        margin-top: 1.5rem;
+        min-height: 420px;
+    }
+
+    .message-bubble {
+        max-width: 90%;
+    }
+
+    .input-wrapper {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn-send {
+        width: 100%;
+        justify-content: center;
+    }
+}
